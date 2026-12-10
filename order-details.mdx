@@ -167,6 +167,28 @@ This card shows what you will receive after all platform deductions are applied.
 
 ---
 
+## Card on hold, not charged yet
+
+Some shop orders only hold the customer's card until the order is complete, for example when items are sold by weight. These orders show a **Card on hold, not charged yet** panel:
+
+- **Weighed items:** enter each weighed item's price from your scale. The card is charged the final total, never more than the hold.
+- **Complete and charge** completes the order and charges the card once it's handed over. It waits until every weighed price is in ("Enter the price of 2 weighed items first") and until the customer has chosen what to do about any out-of-stock item.
+- **Delivered by a Local Pass courier:** the panel says "A Local Pass courier delivers this order. The card is charged when you hand it over in the Local Pass app."
+
+While the card is only held, **Issue Refund** and the status menu are hidden: there's nothing charged to refund yet. Only the store's owner, signed in to this store, can enter weighed prices for now.
+
+---
+
+## Change date
+
+**Change date** moves a pickup, or a delivery you make with your own drivers, to another day and time. Pick the **Day** and **Time**, leave **Email the customer the new date** ticked to let them know, and press **Save new date**.
+
+- If the order was on a delivery route, it's taken off that route. Plan the new day's routes on **Delivery routes**.
+- If the card is only on hold, the new time has to be within a week of the order, because a hold doesn't last longer than that.
+- Pre-orders, order sheets, standing orders, subscription boxes, catering and shipped orders change their dates elsewhere.
+
+---
+
 ## Customer
 
 This card shows:
@@ -208,6 +230,10 @@ Click **Issue Refund** to open the refund dialog. You can choose:
 Select a reason from the dropdown (Customer request, Damaged goods, Wrong item sent, Out of stock, Quality issue, Duplicate order, Other) and confirm the refund amount before proceeding.
 
 The refund is processed through Stripe and the transaction is recorded in the order timeline. The customer receives a refund notification. If it is a full refund, the order status is updated to Refunded.
+
+<Note>
+  Customers can cancel an order themselves only while their card is still on hold. Once it's been charged, they're asked to contact you, and any refund is yours to issue here.
+</Note>
 
 ---
 

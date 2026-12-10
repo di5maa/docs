@@ -4,7 +4,7 @@ title: "Local Coins"
 
 ## How Payments Work
 
-Local Pass processes all payments through **Stripe**, one of the world's most trusted payment platforms. Your card information is never stored on Local Pass servers — it's handled entirely by Stripe's secure infrastructure.
+Local Pass processes all payments through **Stripe**, one of the world's most trusted payment platforms. Your card information is never stored on Local Pass servers — it's handled entirely by our payment processor's secure infrastructure.
 
 ### What Payment Methods Are Accepted?
 
@@ -20,14 +20,13 @@ This depends on the type of order you're placing:
 
 | Order Type | When you're charged |
 | --- | --- |
-| Standard Delivery (LP drivers) | Pre-authorized payment at checkout, captured when driver picks up |
-| Standard Delivery (vendor's own drivers) | Pre-authorized at checkout, captured when products are ready |
-| Express Delivery | Pre-authorized at checkout, captured when driver picks up |
-| Pickup | Pre-authorized at checkout, captured when products are ready |
+| Restaurant order (delivery or pickup, now or scheduled) | Pre-authorized at checkout, captured when the restaurant marks it ready |
+| Food Marketplace Express delivery | Pre-authorized at checkout, captured when your order is picked up |
+| Food Marketplace order with items priced by weight | Pre-authorized at checkout, captured once the store has weighed your items |
+| Other Food Marketplace orders | Immediately at checkout |
 | Shipping | Immediately at checkout |
-| Food Marketplace | Immediately unless vendor offers "Express" delivery |
 
-**Pre-authorization** means a hold is placed on your card but no money moves until the order progresses. If your order is cancelled before the charge is captured, the hold is released automatically. Depending on your bank, this can take 1–5 business days to disappear from your statement.
+**Pre-authorization** means a hold is placed on your card but no money moves until the order progresses. If your order is cancelled before the charge is captured, the hold is released automatically. Depending on your bank, this can take 1–5 business days to disappear from your statement. While your card is only on hold, you can cancel some orders yourself — see [Refunds & Cancellations](/refunds-and-cancellations).
 
 <Note>
   A pre-authorization is not a charge. It will appear as "pending" on your bank statement until it's either captured or released.
@@ -38,10 +37,10 @@ This depends on the type of order you're placing:
 Yes. All transactions on Local Pass are:
 
 - Encrypted end-to-end using TLS
-- Processed by Stripe, which is PCI-DSS Level 1 certified
+- Processed by a payment processor that is PCI-DSS Level 1 certified
 - Protected by 3D Secure when required by your bank
 
-Local Pass never sees your full card number. Stripe handles all sensitive payment data.
+Local Pass never sees your full card number. The payment processor handles all sensitive payment data.
 
 ---
 

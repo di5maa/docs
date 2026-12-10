@@ -101,6 +101,7 @@
             "pages": [
               "restaurants/start-here",
               "restaurants/dashboard",
+              "merchants/reports",
               "merchants/search",
               "merchants/whats-new",
               {
@@ -186,6 +187,7 @@
                 "group": "Store Settings",
                 "pages": [
                   "agrifood-merchants/settings",
+                  "merchants/team",
                   "agrifood-merchants/location",
                   "agrifood-merchants/import-reviews",
                   "agrifood-merchants/update-address",

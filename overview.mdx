@@ -39,6 +39,7 @@ Once the loading screen finishes, you'll arrive at the **Checkout Summary**. Thi
 - Choose your **fulfillment type** (how you want your order delivered or picked up)
 - Review your delivery address or pickup location
 - See your estimated delivery or pickup time
+- For restaurant orders, choose **When**: as soon as possible, or **Schedule** a time up to four days ahead (see [Ordering food](/ordering-food#ordering-for-later))
 - Add delivery notes (e.g. "Leave at door", "Buzzer code 42")
 - Optionally apply **Local Coins** to reduce your total
 - Review a full breakdown of all fees
@@ -53,8 +54,10 @@ Local Pass uses **Stripe** to process all payments securely. When you tap **Chec
 
 - A secure payment sheet opens — you can pay with a saved card, Apple Pay, or Google Pay
 - Your card is authorized (a hold is placed)
-- For most order types, the charge is finalized when your order is confirmed
-- For Express (on-demand) deliveries, the charge is only captured once your driver picks up your order
+- For restaurant orders, the charge is only finalized when the restaurant marks your order ready
+- For Food Marketplace orders, you're charged right away, except Express deliveries (charged once your order is picked up) and orders with items priced by weight (charged once the store has weighed them)
+
+While your card is only on hold, you can cancel some orders yourself. See [Refunds & Cancellations](/refunds-and-cancellations).
 
 You'll never be charged a markup. Every fee is itemized and explained. See [Understanding Your Fees](/understanding-fees) for a full breakdown.
 
@@ -64,7 +67,7 @@ You'll never be charged a markup. Every fee is itemized and explained. See [Unde
 
 After payment, you're taken to the **Order Processing** screen. Please stay on this screen while we:
 
-- Confirm your payment with Stripe
+- Confirm your payment
 - Create your order record
 - Notify the vendor
 - (For delivery orders) Begin matching you with a driver
@@ -90,8 +93,8 @@ Local Pass serves two types of vendors, and the checkout experience is slightly 
 |  | **Restaurant Orders** | **Agrifood / Marketplace Orders** |
 | --- | --- | --- |
 | Fulfillment options | Delivery, Pickup | Delivery, Express, Pickup, Shipping |
-| Who delivers | Local Pass drivers (or vendor's own drivers) | Local Pass drivers, vendor's own drivers, or shipping carriers |
-| Payment capture | Pre-authorized, captured on confirmation | Immediate (Delivery/Pickup) or pre-authorized (Express) |
+| Who delivers | Local Pass couriers (or the vendor's own drivers) | Local Pass couriers, the vendor's own drivers, or shipping carriers |
+| Payment capture | Pre-authorized, captured when the restaurant marks it ready | Immediate, or pre-authorized for Express and for items priced by weight |
 | Shipping available | No | Yes (for products that require it) |
 
 See [Fulfillment Types](/fulfillment-types) for a full explanation of each option.
