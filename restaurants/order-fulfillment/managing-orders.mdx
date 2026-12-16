@@ -45,6 +45,8 @@ Pack and Pickup aren't shown to restaurants.
 - **List:** orders grouped by day and time.
 - **Week** and **Month:** the same orders on a calendar.
 
+Orders with no date yet, such as pre-orders whose pickup day isn't set, aren't on any day. In **All upcoming** they're grouped under **No date set**. When you've picked days, or on the calendar, a button such as **2 with no date yet** takes you to them.
+
 ### Quick chips and filters
 
 - **All**, **Needs you** (orders waiting on you, such as new ones to accept) and **Late**.
@@ -89,14 +91,42 @@ Tick the box on each order you want. A bar appears at the bottom:
 
 ## The Pack tab
 
-Everything to pack for the day, one card per order. Tick each line as you pack it.
+Everything to pack for the day. It has two parts:
 
-- A new shop order has **Accept** on its card.
+- **Collect:** the day's totals by product, so you can take everything off the shelf in one go. Group it by **Storage**, **Category** or **Your groups**. Tick each line as you collect it. **Clear ticks** starts the list again.
+- **Pack:** one row per order, to pack each customer's order.
+
+On a computer, Collect sits beside the list of orders. Each order is a row with **Order**, **Customer**, **Pickup or stop**, **Items**, **Weight**, **Paid** and **Next step**. Open a row to tick its lines one by one, or tick the box at the start of the row to tick every line of that order at once. **Print labels** prints a label for each bag.
+
+On a phone, use the **Collect** and **Pack** tabs. Search and **Filters** are at the top, and a bar at the bottom shows how many orders are packed, with one button for the next thing to do (for example **Pack orders**, **Mark ready** or **Next order**).
+
+The **Paid** column shows how each order is paid:
+
+| Order | What you might see |
+| --- | --- |
+| Shop orders | **Paid**, **Card on hold** or **Pays at pickup** |
+| Pre-orders | **Paid**, **Deposit paid**, **Pays at pickup** or **Not paid yet** |
+| Subscription boxes | **Paid** |
+| Standing orders | **On account** |
+| Wholesale | The order sheet's own words, for example **Paid** or **Invoice sent** |
+
+**Next step** says what's left to do:
+
+- A new shop order has **Accept order**.
 - When you tick the last line of an accepted shop order, it's marked **Ready** and the customer is told. You have a few seconds to press **Undo**.
-- Packed orders fold into a **Packed** list at the end.
-- Catering is packed from Catering, not here.
+- A card payment that's only on hold says to open the order to enter final prices and charge it.
+- A pre-order line that still needs weighing has **Weigh to set the final price** (or **Weigh to send the balance bill**). It opens the pre-order's own pack list.
+- A packed pre-order or box collected at a pickup site says **Packed · hand over in Pickup**.
 
-Your ticks are saved in the browser you're using.
+Packed orders fold into a **Packed** list at the end. **Hide packed** in the filters leaves them out. Catering is packed from Catering, not here.
+
+Pre-orders that don't have a pickup day yet are listed at the top, for example "Christmas turkeys has no pickup day (3 orders)", with **Set pickup day**.
+
+### Your ticks are shared
+
+Ticks are saved for your store, not just in your browser. Everyone on your team sees the same progress on any computer or phone, and so does packing in the Local Pass Business app. Ticks on the **Collect** list also show on the wholesale [Pack list](/merchants/pack-list), and the other way round.
+
+If your ticks can't be saved, an amber note says so, for example "Couldn’t save your ticks. Check your connection." Only your store's owner and team can tick: Local Pass staff see "Only the store’s team can tick here."
 
 ---
 
@@ -105,8 +135,11 @@ Your ticks are saved in the browser you're using.
 Each pickup site's handouts for the day, with a tab per site.
 
 - Tick **Collected** as each order is handed over. This completes the order and can't be undone.
+- A pre-order the customer pays for at pickup shows how much to take, for example "Pays \$42.50", and its button reads **Paid and picked up**.
 - Set how many **Bags** each order has, then **Print tote labels** to stick on each bag.
 - **Print** gives the day's pickup sheet.
+
+Pre-orders that don't have a pickup day yet are listed under the day, under **No pickup day yet**, with the site's tab applied. Each has **Set pickup day**, which opens that pre-order to set the day. They can't be marked collected until they have one.
 
 ---
 

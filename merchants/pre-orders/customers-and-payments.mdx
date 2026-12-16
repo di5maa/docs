@@ -5,22 +5,25 @@ description: "See every pre-order and its payment. Remind or release unpaid rese
 
 The **Customers** tab of a pre-order lists every order. Each one shows the customer (with **Account** or **Guest**), the items, the total and anything owing, the payment, the place (pickup location or delivery zone) and the date.
 
-Pre-order orders also show in **Orders**, marked **Pre-order**, with **Manage in Pre-orders**. They never ring as new orders to accept. Everything you do with them happens here.
+Pre-order orders also show in **Orders**, marked **Pre-order**, with **Manage in Pre-orders**. A pickup order also shows its place and day, or "No pickup day yet". They never ring as new orders to accept. Everything you do with them happens here.
 
 ## How customers pay
 
 You choose this in [Pre-order settings](/merchants/pre-orders/settings#payment):
 
-- **Pay now**: card at checkout. The order is secured at once.
-- **Reserve and pay later**: the customer reserves, and we email them an invoice. Their stock is held until they pay or you release it.
+- **When they order**: card at checkout. The order is paid right away.
+- **After they reserve, by invoice**: the customer reserves, and we email them an invoice. Their stock is held until they pay or you release it.
+- **Let them choose**: the customer picks one of the two.
+- **Customers can pay at pickup**: if you turn this on, customers who pick up can pay cash or card at your counter. See [Pay at pickup](#pay-at-pickup).
 
-Customers pay in full, or a deposit first and the rest later.
+Customers pay the full amount, or a deposit first and the rest later. An order paid at pickup is always paid in full there.
 
 ### Payment states
 
 | State | What it means |
 | --- | --- |
 | **Not paid yet** | Reserved. The first invoice is open and not due yet. |
+| **Pays at pickup** | They pay at your counter when they collect. |
 | **Payment overdue** | The first invoice is past due. |
 | **Paid** | Paid in full. |
 | **Deposit paid** | The deposit is in. No bill for the rest yet. |
@@ -51,6 +54,19 @@ When an invoice is overdue, the customer gets a text saying their order may be r
 
 For a pickup order that's paid in full, press **Picked up** ("Marked as picked up."). The customer isn't emailed.
 
+## Pay at pickup
+
+When **Customers can pay at pickup** is on in the pre-order's payment settings, customers who choose pickup see **Pay at pickup** ("Cash or card at the store.") at checkout. Nothing is charged online. On a shared buy, it's offered to customers buying on their own, not in a split.
+
+**What the customer sees:** "Pay \$_n_ when you pick up." on their order, with the pickup day.
+
+**What you see:** the order shows **Pays at pickup** with the amount. Its stock is held until they collect. Open the order: the **Pays at pickup** card says "They pay \$_n_ at your counter. If nobody comes, release it."
+
+- When they pay and take it, press **Paid and picked up**. You see "Marked as paid and picked up."
+- If they don't come, press **Release**. The stock goes back on sale.
+
+For items sold by weight, enter the **Final weights** first and press **Save weights**: they pay for those weights at your counter. Until you do, **Paid and picked up** says "Enter the final weights first."
+
 ## Do several at once
 
 Tick orders, then use the bar at the bottom:
@@ -64,10 +80,11 @@ Tick orders, then use the bar at the bottom:
 
 ## Final weights
 
-For items sold by weight, enter what you actually weighed in the order's **Final weights**. The order must be paid (in full or the deposit) and not handed over yet.
+For items sold by weight, enter what you actually weighed in the order's **Final weights**. The order must be paid (in full or the deposit), or paying at pickup, and not handed over yet.
 
 - **Deposit orders:** press **Send the final bill**. "We bill the rest of the order at these weights." A weight more than 3 times what was ordered is refused.
 - **Paid in full:** they paid for what they ordered. If you weighed less, press **Save and refund the difference** and they get the difference back. We never charge more. If nothing changes the price, use **Save weights**.
+- **Pays at pickup:** press **Save weights**. They pay for these weights at your counter.
 
 The box shows the items as ordered and about what they come to at your weights, before tax.
 

@@ -66,6 +66,7 @@
               "searching-restaurants",
               "restaurant-profiles",
               "ordering-food",
+              "customers/catering",
               "reviews-and-ratings"
             ]
           },
@@ -87,6 +88,7 @@
                   "customers/farm-boxes/manage"
                 ]
               },
+              "customers/pre-orders",
               "customers/shared-buys"
             ]
           }

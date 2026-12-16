@@ -8,7 +8,7 @@ title: "Payouts & the Wallet page"
 
 ## Where to find it
 
-- **Web dashboard:** Settings → Payments → Wallet.
+- **Web dashboard:** **Payments** in the menu. The page has three tabs: **Wallet**, **Statements** and **Payout account**.
 - **Mobile app (Local Pass Business):** Payments → **Access Wallet** or **Cash Out**. Both buttons open the same web Wallet page in your device's browser — the mobile app has no payments screen of its own; it hands off to the web dashboard for everything past the payment setup banner.
 
 ---
@@ -20,56 +20,65 @@ Because it shows real balance and payout history, the Wallet page asks you to re
 - If your account has a password, you're asked to **re-enter it**.
 - Otherwise (or if you choose "Use SMS verification instead"), a **6-digit code** is texted to the phone number on your account and auto-submits once you type it in.
 
-This confirmation happens once per visit to the Wallet page, not on every dashboard page.
+Once confirmed, you aren't asked again in that browser tab for 12 hours. A new tab, or signing in as someone else, asks again.
 
 ---
 
 ## What the Wallet page shows
 
+### Notices
+
+Anything that needs you shows at the top of the page:
+
+- **"No payout account is connected, so your balance is waiting here."** Press **Connect one** to set it up.
+- **Your payment account needs more details** to keep paying out to your bank, for example an ID check or a bank detail. Press **Add details**: it opens the **Payout account** tab, where a button takes you to finish them. See [Payment setup](/restaurants/payments/onboarding#if-your-payment-account-needs-more-details). The notice goes away once nothing more is needed.
+- If your balance is below the **\$5.00 CAD** minimum, a note explains it rolls over to the next payout.
+
 ### Balance card
 
-The top card shows **net earnings + taxes** and the **platform fee**, updated live as orders complete.
+The top card shows your **next payout**, how much of it is tax you collected, and the **commission incl. tax**. It updates as orders complete.
 
-### Paid out automatically
+### Payout schedule
 
-A panel explains the nightly schedule and shows a live countdown to the next payout (e.g. "tomorrow at 3:00 AM PST, in about 7 hours"). Two warnings can appear here:
-
-- If your balance is below the **\$5.00 CAD** minimum, a note explains it will roll over into the next payout that clears it.
-- If your payment account isn't verified yet, a warning explains payouts are on hold, with a link back to finish verification.
+Shows when the next payout goes, for example "tomorrow at 3:00 AM PT (in about 7 hours)". There's nothing to press.
 
 ### Payment breakdown
 
-A line-item view of the current balance:
+What makes up the next payout:
 
 | Line | Meaning |
 | --- | --- |
-| **Gross pay** | Total revenue from completed orders |
-| **Taxes** | Sales tax collected, paid out alongside earnings |
-| **Discounts** | Subtracted if any apply |
-| **Driver payouts** | Subtracted if the vendor subsidizes delivery |
-| **Platform fees (incl. taxes)** | Local Pass's commission plus tax on that commission |
-| **Cancellation fees** | Any fees from cancelled orders |
-| **Processing fee** | A flat **\$1.00 CAD**, charged on every nightly payout — not a fee for speed |
-| **Net payout** | What actually gets transferred |
+| **Sales credited** | Your sales from completed orders |
+| **Your promotions** | Discounts you funded, subtracted |
+| **Tax collected** | Sales tax your customers paid, paid out with your sales |
+| **Commission** | Local Pass's commission |
+| **Tax on commission** | GST and PST on the commission |
+| **Couriers** | Delivery costs you cover, if any |
+| **Card processing & refund fees** | Card fees on some orders, and fees from refunds |
+| **Next payout** | What goes to your payment account |
 
 ### Payout balance
 
-A separate card shows the balance sitting with your payment account — **Available** (ready to reach your bank) and **Pending** (still settling) — with a refresh button. This is money already released from your Local Pass wallet; it's on its way to your bank account on the payment processor's own schedule.
+A separate card shows the balance sitting with your payment account — **Available** (ready to reach your bank) and **On its way** (still settling) — with a refresh button. This is money already released from your Local Pass wallet; it's on its way to your bank account on the payment processor's own schedule.
 
-### Transfers, Payouts, Summary, and Statements
+### Payouts, Paid directly, Bank deposits and Account activity
 
 Four tabs below the balance:
 
-- **Transfers** — money moved from your Local Pass wallet to your payment account (the nightly runs).
-- **Payouts** — money moved from your payment account to your bank, with a status badge (Paid, Pending, In transit, Canceled, Failed) and an "Instant" tag if that particular bank deposit was expedited.
-- **Summary** — Received / Paid out / Retained totals over the last 7 days, this month, or this year.
-- **Statements** — downloadable statements, described on their own page.
+- **Payouts** — money sent from your Local Pass wallet to your payment account (the nightly runs).
+- **Paid directly** — the last 90 days of orders paid straight to your payment account, such as pre-orders paid by card, with the **Amount** and the **Local Pass fee**. These never pass through your wallet: your payment account pays them to your bank on its own schedule. A pre-order bill you marked as paid (cash, e-Transfer and so on) is tagged **Marked paid in Stripe**: the customer paid you outside the payment account, so its Local Pass fee comes off your next payout. Refunds are tagged **Refund**.
+- **Bank deposits** — money moved from your payment account to your bank, with a status badge (Paid, Pending, In transit, Canceled, Failed) and an **Instant** tag if that deposit was expedited. If the list can't load, you see "Couldn't load bank deposits." with **Try again**.
+- **Account activity** — **Received**, **Paid out** and **Retained** over **7 days**, **This month** or **This year**. **Received** counts the transfers from Local Pass plus what was paid to you directly (after the Local Pass fee), for example "12 transfers · 3 paid directly". **Retained** is Received minus Paid out. Below that: what's **On its way to your bank**, and your **Available balance** and **Pending balance**.
 
-An **Export CSV** button on the Transfers/Payouts/Summary tabs downloads the full transfer and payout history at once.
+An **Export CSV** button downloads the full transfer and bank deposit history at once.
 
-### Help
+### Statements
 
-The **Help** button in the top right shows the current payout policy text (kept up to date centrally, not hardcoded into the app).
+The **Statements** tab has your statements for any period and [Export for your accountant](/merchants/accounting-export). In a statement, **By kind of order** shows, for each kind of order, what was paid to you directly by card and what you marked paid, as separate amounts. Pre-orders paid by card add nothing to your payout: the fee was already taken. For a pre-order bill you marked paid, the Local Pass fee comes off your payout. The PDF statement explains the same in its notes.
+
+### Payout policy
+
+The **Payout policy** button in the top right shows the current payout policy text.
 
 ---
 

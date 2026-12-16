@@ -1,59 +1,106 @@
 ---
 title: "Dates, pack list and packing"
-description: "Set the pickup or delivery date for each place, then pack pre-orders place by place and print packing slips."
+description: "Set the pickup or delivery day for each place, or let customers pick their own pickup day. Then collect, pack and print slips from the Pack list."
 ---
 
-When your stock is coming, give each pickup location and delivery zone its date. Then pack from the **Pack list** tab.
+Everything about getting orders out is on the pre-order's **Fulfillment** tab. It has two parts:
 
-## Set the dates
+- **Days & places**: your pickup places and delivery zones, and the day for each one.
+- **Pack list**: what to collect and pack, order by order.
 
-Open the pre-order's **Delivery** tab. Orders are grouped by place: each pickup location and each delivery zone. A banner says how many orders need a date.
+In the app, these are still the **Delivery** and **Pack list** tabs.
+
+## Days & places
+
+The top shows **Orders**, how many are **Dated**, and your **Pickup locations** and **Delivery zones**. Every place you offer is listed, even before anyone orders, so you can set its day early. A banner says how many orders need a date.
+
+Each place shows its day and times, or **No pickup day yet** / **No delivery day yet**.
 
 - Press **Set date** on a place to date every order there, or tick some orders and press **Set date for selected**.
-- Choose the date and press **Save and email them**. It must be today or later, and within a year.
+- Choose the day and press **Save and email them**. It must be today or later.
 - **Change date** works the same way.
+- On a place nobody has ordered from yet, the button is **Save**. Nobody is emailed. New orders get that day.
 
-The date also becomes the date on your pre-order page for anyone who orders from then on.
+When you date a whole place, new orders there get that day too.
 
 **What the customer gets:** an email, "Pickup date for your pre-order" or "Delivery date for your pre-order", with the date and times (and, for pickup, your **How to find it** notes), and a text with the date and times. If the order isn't paid yet, the email asks them to pay. If they paid a deposit, they also get the bill for the rest.
 
-You can also give a place its date ahead of time in the pre-order's **Settings** (**On a date**), or choose **Set it later**.
+Below the orders are the places themselves: **Pickup** and **Delivery**. Add a place with **New location** or **New zone**, or pick one from your Pre-order settings. Turn pickup or delivery off with its switch. Each place's day is set above with **Set date**.
+
+### Customers pick their own pickup day
+
+On a pre-order (not a shared buy), a pickup place can let each customer choose their own day. Set it while you set up the pre-order: on **When & where**, open the place and, under **Pickup date**, choose **Customers pick**. (The other choices are **On a date** and **Set it later**.)
+
+- **Ready from**: **Same day**, **Next day**, **In 2 days** or **In 3 days** after they order.
+- The days of the week customers can choose, **Mon** to **Sun**. Keep at least one.
+
+Customers choose a day in the next 14 days. Same day needs the order an hour before your pickup hours end.
+
+**What you see:** the place shows **They pick** and a line such as "Customers pick a day · from the next day · Mon–Fri". It has no **Set date** button, and each order shows the day the customer chose. In **Orders**, a pre-order pickup shows its place and day.
+
+**What the customer sees:** on your pre-order page, the place says "You pick the day". When they choose it at checkout, a **Pickup day** row of dates appears and they tap one.
+
+### A day that has passed
+
+A pickup or delivery day that has passed can't take new orders. On your page, customers see "This pickup day has passed." on that place and can't choose it.
+
+If you reopen a pre-order, or move its order-by time later, while a place's day has passed, you see "These dates have passed:" with the places. Choose new dates on the **Fulfillment** tab, then save.
 
 ### Deliveries and routes
 
 A dated delivery order goes onto your [Delivery routes](/merchants/delivery-routes) for that day by itself. Press **Delivery routes** on a dated zone to open them. In the app, this opens the business portal.
 
-The Delivery tab shows each order's customer, address (with a map link), items, payment and how much is packed. Filter by place, date or payment, or search.
+Each place lists its orders: customer, address (with a map link), items, payment and how much is packed. Filter by place, date or payment, or search.
 
 ## Pack list
 
-The **Pack list** tab adds up what to pack, place by place. It fills in as orders come in. Cancelled and released orders are left out.
+The **Pack list** adds up what to collect and pack, place by place. It fills in as orders come in. Cancelled, refunded and released orders are left out. It works the same way as the wholesale [Pack list](/merchants/pack-list).
 
-- Pick a date: **All dates**, one date, or **No date**.
+At the top:
+
+- Pick a day: **All dates**, one day, or **No date** for orders without a day yet.
 - Search by customer, order number or item, and pick a place.
 - **Paid only** is on at first. Unpaid orders are listed apart, at the bottom, and left out of the totals. Turn it off to pack them too.
-- Show orders **To pack**, **Packed** or **All**.
 
-### Pick list
+A line shows how many orders are packed (for example "3 of 8 packed") with a bar. When everything is done it says **Everything is packed**.
 
-Each place's items, added up. Tick an item to mark it packed on every order at that place. A line shows **Done**, how many are packed and left, or **none packed**.
+On a phone, the filters are in one **Filters** sheet, and **Collect** and **Pack** are two tabs. A bar at the bottom shows how many are packed and the next thing to do.
 
-### By order
+### Collect
 
-One card per order, with the customer, pickup or delivery, the order number and its payment. Tick lines as you pack. **Mark all packed** ticks every order the filters show at that place. You can untick any afterwards.
+Each place's items, added up: what to take off the shelf for that place. Tick an item once you've collected it. This doesn't pack any order. **Clear ticks** starts over.
 
-In the app, switch between **By item** and **By order**.
+### Pack
 
-### Where your ticks are kept
+Show orders **To pack**, **Packed** or **All**.
 
-- **Portal:** on this device only. Ticks in one browser don't show on another.
-- **App:** shared with every device you pack on in the app, as you go.
+On a computer, it's a table: Order, Customer, Pickup or stop, Items, Weight, Paid and Next step. Open a row to tick its lines. The box at the start of a row ticks every line of that order at once.
 
-The two don't share ticks with each other. Pick one place to pack from.
+On a phone, there's a card per order. Tick lines as you pack. **Mark all packed** ticks every order the filters show at that place. You can untick any afterwards.
+
+**Next step** tells you what an order still needs:
+
+- **Weigh to send the balance bill** or **Weigh to set the final price**: an item sold by weight has no final weight yet. It opens the order at **Final weights**. See [Final weights](/merchants/pre-orders/customers-and-payments#final-weights).
+- **Packed · hand over in Pickup**: opens **Order fulfillment → Pickup** for that day.
+
+### Your ticks are kept everywhere
+
+Ticks are saved as you go. They show on every computer, phone and tablet your team packs on, in the portal and in the Business app, so two people can pack the same pre-order.
 
 ### Print
 
-Press **Print pick list and slips** (app: **Print** or **Share as PDF**). You get the pick list, then one packing slip per order. A slip for an unpaid order says "Not paid yet: check before it goes." Delivery slips have lines for who received it and when.
+Press **Print list and slips** (**Print list, slips and bag labels** when there are community bags). You get the collect list, then one packing slip per order. Each slip shows that order's own day, including the day a customer picked. A slip for an unpaid order says "Not paid yet: check before it goes." Delivery slips have lines for who received it and when.
+
+In the app, press **Print** or **Share as PDF**.
+
+## Pickups with no day yet
+
+Pickup pre-orders that don't have a day yet aren't forgotten:
+
+- **Order fulfillment → Pickup** lists them under **No pickup day yet**, each with **Set pickup day**.
+- **Order fulfillment → Pack** shows a line for each pre-order with no pickup day, with **Set pickup day**.
+
+**Set pickup day** opens the pre-order's **Fulfillment** tab.
 
 ## Packing mode (app)
 

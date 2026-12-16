@@ -18,13 +18,13 @@ Local Pass supports three fulfilment modes: Local Pass Delivery, Pickup, and Ven
   <Tab title="Local Pass Delivery">
     ### Local Pass Delivery
 
-    A customer places an order and selects standard delivery. Local Pass dispatches a driver from its network to collect the order from the vendor and deliver it to the customer.
+    A customer places an order and selects standard delivery. Local Pass sends a Local Pass courier to collect the order from the vendor and deliver it to the customer.
 
     **How it works:**
 
     - Customer pays for delivery at checkout
-    - Local Pass assigns a driver from its network
-    - Driver collects from the vendor's location
+    - Local Pass assigns a Local Pass courier
+    - The courier collects from the vendor's location
     - Vendor is not involved in the logistics
 
     **Wallet impact:**
@@ -34,18 +34,18 @@ Local Pass supports three fulfilment modes: Local Pass Delivery, Pickup, and Ven
     | **Subtotal** | ✅ Yes | Order subtotal |
     | **Tax** | ✅ Yes | Customer-paid tax |
     | **Platform fee** | ✅ Yes | Local Pass service fee |
-    | **Driver payouts** | ⚠️ Conditional | Included if you contribute to driver costs |
+    | **Couriers** | ⚠️ Conditional | Included if you contribute to courier costs |
     | **Cancellation fees** | ⚠️ Conditional | Only if you cancel the order |
     | **Discounts** | ⚠️ Conditional | Only if a promotion applied |
 
     <Note>
-      **Driver payouts** are deducted **after** the nightly transfer completes, not from the transfer amount itself. They're tracked separately for driver cost accounting.
+      **Couriers** costs come off your next payout, on their own line in the Payment breakdown.
     </Note>
   </Tab>
   <Tab title="Pickup">
     ### Pickup
 
-    The customer places an order and collects it directly from the vendor's location. No driver is dispatched.
+    The customer places an order and collects it directly from the vendor's location. No courier is sent.
 
     **How it works:**
 
@@ -61,7 +61,7 @@ Local Pass supports three fulfilment modes: Local Pass Delivery, Pickup, and Ven
     | **Subtotal** | ✅ Yes | Order subtotal |
     | **Tax** | ✅ Yes | Customer-paid tax |
     | **Platform fee** | ✅ Yes | Local Pass service fee |
-    | **Driver payouts** | ❌ No | No driver involved |
+    | **Couriers** | ❌ No | No courier involved |
     | **Cancellation fees** | ⚠️ Conditional | Only if you cancel the order |
     | **Discounts** | ⚠️ Conditional | Only if a promotion applied |
   </Tab>
@@ -75,7 +75,7 @@ Local Pass supports three fulfilment modes: Local Pass Delivery, Pickup, and Ven
     - Customer selects vendor delivery at checkout
     - Local Pass processes payment as normal
     - Vendor arranges delivery using their own resources
-    - No Local Pass driver dispatch
+    - No Local Pass courier
 
     **Wallet impact:**
 
@@ -84,7 +84,7 @@ Local Pass supports three fulfilment modes: Local Pass Delivery, Pickup, and Ven
     | **Subtotal** | ✅ Yes | Order subtotal |
     | **Tax** | ✅ Yes | Customer-paid tax |
     | **Platform fee** | ✅ Yes | Local Pass service fee |
-    | **Driver payouts** | ❌ No | You handle your own delivery costs |
+    | **Couriers** | ❌ No | You handle your own delivery costs |
     | **Cancellation fees** | ⚠️ Conditional | Only if you cancel the order |
     | **Discounts** | ⚠️ Conditional | Only if a promotion applied |
   </Tab>
@@ -97,26 +97,26 @@ Local Pass supports three fulfilment modes: Local Pass Delivery, Pickup, and Ven
 | Line | Local Pass Delivery | Pickup | Vendor's Own Delivery |
 | --- | --- | --- | --- |
 | **Platform fee** | ✅ Always | ✅ Always | ✅ Always |
-| **Driver payouts** | ⚠️ If you contribute to driver costs | ❌ Never | ❌ Never |
+| **Couriers** | ⚠️ If you contribute to courier costs | ❌ Never | ❌ Never |
 | **Cancellation fees** | ⚠️ If cancelled | ⚠️ If cancelled | ⚠️ If cancelled |
 | **Discounts** | ⚠️ If a promotion is active | ⚠️ If a promotion is active | ⚠️ If a promotion is active |
 
 ---
 
-## Driver payouts explained
+## Courier costs explained
 
-The **Driver payouts** line appears in your wallet **only for Local Pass Delivery** orders where you contribute toward driver costs.
+The **Couriers** line appears in your wallet **only for Local Pass Delivery** orders where you contribute toward the courier's cost.
 
 <AccordionGroup>
   <Accordion title="What is it?">
-    When you use your own free-delivery offer on a Local Pass Delivery order, the customer pays \$0 for delivery at checkout. Local Pass covers the driver's cost on your behalf, and that amount is then deducted from your wallet.
+    When you use your own free-delivery offer on a Local Pass Delivery order, the customer pays \$0 for delivery at checkout. Local Pass covers the Local Pass courier's cost on your behalf, and that amount is then deducted from your wallet.
   </Accordion>
 
   <Accordion title="How is it deducted?">
-    Driver payouts are **not subtracted from the nightly transfer amount itself**. They're deducted from your wallet balance **after** a successful transfer, so your payout record always reflects the transfer on its own, with driver costs tracked separately.
+    It comes off your next payout. The **Payment breakdown** on the Wallet page lists it on its own line, so you can see it apart from your sales and fees.
   </Accordion>
 
   <Accordion title="Is it shown to vendors?">
-    Yes. Whenever a driver payout applies, a "Driver payouts: −\$X.XX" line item appears in the Payment Breakdown section of the Wallet page, along with an info button explaining it.
+    Yes. Whenever it applies, a **Couriers** line with the amount (for example −\$4.50) appears in the **Payment breakdown** section of the Wallet page.
   </Accordion>
 </AccordionGroup>
